@@ -40,3 +40,11 @@
     max-width: 400px;
     line-height: 20px;
 }
+
+@media (max-width:767px) {
+    .slogan{
+        font-size: 56px;
+        line-height: 64px;
+        letter-spacing: 0;
+    }
+}

@@ -63,25 +63,25 @@
 
 .hamburger {
     display: none;
+    background-color: transparent;
+    border: none;
 }
 
 @media (max-width:767px) {
     .hamburger {
         display: inline-block;
     }
-
-    
     .menu {
         display: none;
         flex-direction: column;
         align-items: start;
         position: absolute;
-        background-color: red;
-        top: 87px;
+        background-color: white;
+        top: 82px;
         left: 0;
         padding: 16px 40px;
         width: 100%;
-        gap: 0;
+        gap: 8px;
     }
     .active {
         display: flex;
@@ -94,6 +94,12 @@
     .nav_btns {
         flex-direction: column;
         align-items: start;
-        gap: 0;
+        gap: 4px;
+    }
+    .sec_btn{
+        padding: 8px;
+    }
+    .prim_btn{
+        padding: 8px;
     }
 }
