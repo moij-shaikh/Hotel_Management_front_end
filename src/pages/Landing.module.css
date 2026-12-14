@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+
+
 .hero {
     background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url('../assets/hotel_bg.jpg');
     background-size: cover;
@@ -8,43 +11,157 @@
 }
 
 .hero_content {
-    padding-left:40px ;
+    padding: 100px 50px;
     min-height: 80vh;
     min-width: 80vw;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: flex-start;
     gap: 16px;
+    margin: 0 auto;
 }
 
 .hero_address {
-    background: var(--accent);
+    background: rgba(255, 255, 255, 0.12);
     padding: 8px 16px;
     width: fit-content;
     border-radius: 16px;
-    font-size: 16px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
     text-align: center;
+    backdrop-filter: blur(10px);
+    color: #E4CDA9;
+}
+
+.location_dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #E4CDA9;
 }
 
 .slogan {
     font-family: "Cormorant";
     font-size: 80px;
     line-height: 88px;
-    letter-spacing: 0.5px;
+    letter-spacing: -1.1px;
     font-weight: bold;
     color: white;
 }
-.hero_content p{
+
+.slogan span {
+    color: #D5B98C;
+    font-style: italic;
+}
+
+.hero_content p {
     font-size: 16px;
     color: white;
-    max-width: 400px;
-    line-height: 20px;
+    max-width: 480px;
+    line-height: 28px;
+    margin: 0;
+}
+
+.hero_button {
+    background: #D5B98C;
+    color: #25251F;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 8px 32px;
+    transition: all 0.3s ease;
+}
+
+.hero_button:hover {
+    background: #E8D4B0;
+    transform: translateY(-3px);
+}
+
+.featured_sec{
+    margin-top: 64px;
+    padding: 0 24px;
+}
+.featured_sec_info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.featured_sec_info p{
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 160px;
+}
+.featured_sec_info h1 {
+    font-size: 36px;
+    line-height: 44px;
+    font-family: "DM Serif Display", serif;
+    letter-spacing: 1px;
+}
+.featured_sec_info span{
+    background-color: #A9EDD7;
+    color: #002019;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 650;
+    border-radius: 8px;
+    width: fit-content;
+}
+.featured_sec_rooms{
+    margin-top: 64px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    grid-template-rows: auto;
+    gap: 24px;
+}
+
+.why_us_sec{
+    margin-top:64px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.why_us_sec span{
+    background-color: #DCE1FF;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 650;
+    width: fit-content;
+}
+
+.why_us_sec h1{
+    font-size: 36px;
+    font-family: "DM Serif Display", serif;
 }
 
 @media (max-width:767px) {
-    .slogan{
-        font-size: 56px;
-        line-height: 64px;
-        letter-spacing: 0;
+
+    .hero_content {
+        padding: 88px 25px;
+        gap: 20px;
+    }
+
+    .slogan {
+        font-size: clamp(44px, 9vw, 62px);
+        line-height: 56px;
+        letter-spacing: -1px;
+    }
+
+    .hero_content p {
+        font-size: 14px;
+        max-width: 380px;
+    }
+}
+
+@media (max-width:400px) {
+    .hero_content {
+        padding: 0 16px;
     }
 }
