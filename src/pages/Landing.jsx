@@ -32,12 +32,23 @@ export default () => {
             </div>
         </section>
         <section className={style.why_us_sec}>
-            <span>The Quality Standard</span>
-            <h1>Why Guests Choose US</h1>
+            <div className={style.why_us_heading}>
+                <span>The Quality Standard</span>
+                <h1>Why Guests Choose US</h1>
+                <p>
+                    Thoughtful details and exceptional hospitality
+                    make every stay memorable.
+                </p>
+            </div>
+
             <div className={style.why_us_sec_info}>
+                <Infocard />
+                <Infocard />
+                <Infocard />
+                <Infocard />
 
             </div>
         </section>
-        <Infocard/>
+
     </>
 }

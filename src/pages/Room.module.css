@@ -1,0 +1,81 @@
+.hero {
+    margin-top: 64px 24px 0;
+}
+
+.hero_heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hero_heading h1 {
+    font-size: clamp(42px, 12vw, 36px);
+    font-weight: bold;
+    font-family: "Cormorant";
+
+}
+
+.hero_heading span {
+    width: fit-content;
+    padding: 4px 16px;
+    border-radius: 8px;
+    background-color: #DCE1FF;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.hero_heading p {
+    max-width: 600px;
+    color: #45464E;
+    font-weight: 400;
+}
+
+.room_section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+.search_sec{}
+.search_area {
+    margin: 40px 24px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+#search_field,
+#search_type,
+#search_capacity,
+#search_price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.search_area_search_bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.search_area_search_bar input[type='search'] {
+    border: none;
+    outline: none;
+    padding: 4px 8px;
+}
+
+select{
+    font-size: 14px;
+    padding: 4px 10px;
+    border: 1px solid black;
+    color: #1B1B1E;
+    background-color: transparent;
+}

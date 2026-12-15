@@ -5,7 +5,7 @@ import Landing from './pages/Landing'
 import Room from './pages/Room'
 import About from './pages/About'
 import Contact from './pages/Contact'
-
+import Footer from './components/Footer'
 import Login from './pages/user/Login'
 import Register from './pages/user/Register'
 
@@ -20,5 +20,7 @@ export default () => {
       <Route path='/login' element={<Login/>} />
       <Route path='/register' element={<Register/>} />
     </Routes>
+
+    <Footer/>
   </>
 }

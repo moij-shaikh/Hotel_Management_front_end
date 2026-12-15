@@ -13,16 +13,16 @@ export default () => {
                     viewBox="0 0 32 32"
                     width="34" height="34" fill="none">
                     <rect x="2" y="2" width="28" height="28" rx="7"
-                        stroke="currentColor" stroke-width="1.6" />
+                        stroke="currentColor" strokeWidth="1.6" />
                     <path d="M7 23V10L14 18L21 10V23"
-                        stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round" />
+                        stroke="currentColor" strokeWidth="2"
+                        strokeLinecap="round" strokeLinejoin="round" />
                     <path d="M18 23L25 10"
-                        stroke="#B77A50" stroke-width="2"
-                        stroke-linecap="round" />
+                        stroke="#B77A50" strokeWidth="2"
+                        strokeLinecap="round" />
                 </svg>
 
-                <h1>My Hotel</h1>
+                <h1>MY HOTEL</h1>
             </div>
             <button className={style.hamburger} onClick={() => { setIsMenu(!isMenu) }}>
                 {isMenu ? <X size={32} /> : <Menu size={32} />}
