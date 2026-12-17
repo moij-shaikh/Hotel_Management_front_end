@@ -6,11 +6,11 @@
     align-items: center;
     justify-content: space-between;
     padding: 40px ;
+    width: 100%;
 }
 .footer_sec_heading{
     display: flex;
     align-items: center;
-    justify-content: center;
     gap: 16px;
 }
 .footer_sec_heading h4{
@@ -20,8 +20,26 @@
 .footer_sec_links{
     display: flex;
     align-items: center;
-    justify-content: center;
     gap: 16px;
     color: #EAE7EB;
 
+}
+
+@media (max-width:767px){
+    .footer_sec{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        padding: 0;
+    }
+    .footer_sec_heading{
+        flex-direction: column;
+           text-align: center;
+        gap: 8px;
+    }
+    .footer_sec_links{
+        gap: 8px;
+        padding: 16px 0;
+    }
 }

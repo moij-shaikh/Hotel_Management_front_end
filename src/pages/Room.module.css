@@ -1,5 +1,5 @@
 .hero {
-    margin-top: 64px 24px 0;
+    margin: 64px 40px 0 ;
 }
 
 .hero_heading {
@@ -9,7 +9,7 @@
 }
 
 .hero_heading h1 {
-    font-size: clamp(42px, 12vw, 36px);
+    font-size: clamp(42px, 8vw, 36px);
     font-weight: bold;
     font-family: "Cormorant";
 
@@ -35,14 +35,21 @@
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 24px;
 }
-.search_sec{}
-.search_area {
-    margin: 40px 24px;
+
+.search_sec {
+    margin: 40px;
+    padding: 40px;
     background: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    flex-wrap: wrap;
+    border: 1px solid #DADAE2;
+    border-radius: 8px;
+
+}
+
+.search_area {
+    display: grid;
+    grid-template-columns: 2fr repeat(3, 1fr);
+    gap: 16px;
+    align-items: end;
 }
 
 #search_field,
@@ -54,28 +61,83 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
-    flex: 1;
+
+}
+
+.search_area label {
+    font-size: 12px;
+    font-weight: 650;
+    color: #292A35;
+
 }
 
 .search_area_search_bar {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     border: 1px solid black;
-    padding: 4px 8px;
-    border-radius: 8px;
+    padding: 4px 12px;
+    border-radius: 6px;
+    width: 100%;
+    height: 38px;
+    color: #555B6D;
+    background-color: #FAFAFC;
 }
 
 .search_area_search_bar input[type='search'] {
+     width: 100%;
     border: none;
     outline: none;
     padding: 4px 8px;
+    background: transparent;
+    font-size: 13px;
 }
 
-select{
-    font-size: 14px;
-    padding: 4px 10px;
-    border: 1px solid black;
+select {
+    font-size: 13px;
+    padding: 0 10px;
+    border: 1px solid #D7D7DF;
+    border-radius: 5px;
     color: #1B1B1E;
-    background-color: transparent;
+    background-color: #FAFAFC;
+    color: #303143;
+    width: 100%;
+    height: 38px;
+    cursor: pointer;
+    outline: none;
+}
+
+.search_bottom{
+    border-top: 1px solid lightgray;
+    padding-top:16px;
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.show_available_room, .reset_filters{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+@media (max-width:767px){
+    .search_area{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width:565px){
+    .search_sec{
+        padding: 16px;
+    }
+    .search_area{
+        grid-template-columns: 1fr;
+    }
+    .search_bottom{
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-start;
+    }
 }

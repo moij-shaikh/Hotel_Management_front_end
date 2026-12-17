@@ -1,6 +1,6 @@
 import style from './Room.module.css'
 import Roomcard from '../components/RoomCard'
-import { Search } from 'lucide-react'
+import { Search , RefreshCcw} from 'lucide-react'
 
 export default () => {
     return <>
@@ -16,35 +16,51 @@ export default () => {
         <section className={style.search_sec}>
             <article className={style.search_area}>
                 <div id={style.search_field}>
-                    <label>Search Rooms</label>
+                    <label htmlFor='search' >Search Rooms</label>
                     <div className={style.search_area_search_bar}>
                         <Search size={18} />
-                        <input type='search' placeholder='Search by names' />
+                        <input type='search' id='search' placeholder='Search by names' />
                     </div>
                 </div>
                 <div id={style.search_type}>
-                    <label>Room Type</label>
-                    <select>
+                    <label htmlFor='room_type' >Room Type</label>
+                    <select id='room_type' >
                         <option>All types</option>
-                        <option>All types</option>
+                        <option>Deluxe</option>
+                        <option>Suite</option>
+                        <option>Penthouse</option>
                     </select>
                 </div>
                 <div id={style.search_capacity}>
-                    <label>Capacity</label>
-                    <select>
+                    <label htmlFor='capacity' >Capacity</label>
+                    <select id='capacity'>
                         <option>Any Capacity</option>
+                        <option>2+ Guests</option>
+                        <option>3+ Guests</option>
+                        <option>4+ Guests</option>
                     </select>
-
                 </div>
                 <div id={style.search_price}>
-                    <label>Max Price / Night</label>
-                    <select>
+                    <label htmlFor='price'>Max Price / Night</label>
+                    <select id='price'>
                         <option>All Price</option>
+                        <option>Under ₹2,000</option>
+                        <option>Under ₹5,000</option>
+                        <option>Under ₹10,000</option>
                     </select>
                 </div>
-
-
             </article>
+            <aside className={style.search_bottom}>
+                <div className={style.show_available_room} >
+                    <input type='checkbox' id='show_available_room' />
+                    <label htmlFor='show_available_room' >Show available only</label>
+                </div>
+                <div className={style.reset_filters}>
+                    <RefreshCcw size={14} color='red'/>
+                    <span>Reset all filters</span>
+                </div>
+            </aside>
+
         </section>
         <section className={style.room_section}>
             <Roomcard />
