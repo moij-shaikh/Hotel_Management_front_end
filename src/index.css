@@ -14,6 +14,16 @@
     --accent:#D8C6A5;
 
 }
+html, body, #root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+}
 body{
     background-color: #F7F6F2;
 }

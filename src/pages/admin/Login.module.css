@@ -1,0 +1,91 @@
+.login_page {
+    margin: 200px auto ;
+    background-color: white;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid lightblue;
+    max-width: 480px;
+}
+
+.page_heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.page_heading h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #202b50;
+}
+
+.page_heading p {
+    font-size: 12px;
+    line-height: 18px;
+    color: #34405f;
+}
+
+.login_form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 20px 0 0;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form_group label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #202b50;
+}
+
+.form_group aside {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form_group aside a {
+    font-size: 11px;
+    font-weight: 600;
+    color: #202b50;
+    text-decoration: none;
+}
+
+.form_group input {
+    width: 100%;
+    height: 35px;
+    padding: 0 10px;
+    border: 1px solid #d0d2df;
+    border-radius: 8px;
+    background-color: #fafaff;
+    color: #202b50;
+    font-size: 13px;
+    outline: none;
+}
+
+.submit_btn {
+    width: 100%;
+    height: 33px;
+    background-color: #202b50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit_btn:hover {
+    background-color: #303d68;
+}
+
+.page_cta {
+    margin-top: 18px;
+    border-top: 1px solid #d5d5df;
+}

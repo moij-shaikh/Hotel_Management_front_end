@@ -1,0 +1,171 @@
+
+.room_card {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    background-color: white;
+
+    border: 1px solid #E0DFE7;
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    max-width: 800px;
+}
+
+.card_image {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+
+    background-color: #E8E7ED;
+}
+
+.card_image img {
+    object-fit: contain;
+    object-position: center;
+    width: 100%;
+    height: 100%;
+}
+
+.room_details {
+    display: flex;
+    flex-direction: column;
+
+    padding: 24px;
+
+    gap: 20px;
+}
+
+.room_heading {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.room_heading h3 {
+    font-size: 22px;
+    color: #1E2952;
+}
+
+.room_heading span {
+    font-size: 13px;
+    color: #777783;
+}
+
+.booking_dates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 16px;
+}
+
+.booking_dates label {
+    font-size: 12px;
+    color: #777783;
+}
+
+.booking_dates p {
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #292A35;
+}
+
+.booking_price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    border-top: 1px solid #E8E7ED;
+    border-bottom: 1px solid #E8E7ED;
+}
+
+.booking_price p {
+    font-size: 13px;
+    color: #777783;
+}
+
+.booking_price h4 {
+    font-size: 16px;
+    color: #1E2952;
+}
+
+.booking_total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.booking_total span {
+    font-size: 14px;
+    color: #555565;
+}
+
+.booking_total strong {
+    font-size: 20px;
+    color: #1E2952;
+}
+
+.card_cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 16px;
+}
+
+.cancel_booking,
+.extent_booking {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    flex: 1;
+    color: white;
+
+}
+
+.extent_booking {
+    background-color: #1E2952;
+
+}
+
+.cancel_booking {
+    background-color: rgb(155, 75, 75);
+}
+
+.extent_booking:hover {
+    background-color: #35477E;
+}
+
+@media (max-width: 600px) {
+
+    .booking_page {
+        padding: 12px;
+    }
+
+    .room_card {
+        grid-template-columns: 1fr;
+    }
+
+    .card_image {
+        height: 200px;
+    }
+
+    .room_details {
+        padding: 12px;
+    }
+
+}
+@media (max-width:340px){
+    .card_cta{
+        flex-direction: column;
+        gap: 8px;
+    }
+    .card_cta button{
+        width: 100%;
+    }
+}
