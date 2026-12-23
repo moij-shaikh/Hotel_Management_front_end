@@ -1,8 +1,17 @@
 import style from './Room.module.css'
 import Roomcard from '../components/RoomCard'
 import { Search , RefreshCcw} from 'lucide-react'
+import { useEffect } from 'react'
 
+import state from '../store/roomStore'
 export default () => {
+    const rooms =state((s)=>s.rooms)
+    const fetchRoom=state((s)=>s.fetchRoom)
+    useEffect(()=>{
+        fetchRoom()
+    },[])
+
+
     return <>
         <section className={style.hero}>
             <div className={style.hero_heading}>
@@ -63,10 +72,10 @@ export default () => {
 
         </section>
         <section className={style.room_section}>
-            <Roomcard />
-            <Roomcard />
-            <Roomcard />
-            <Roomcard />
+            {
+                rooms.map((room)=><Roomcard key={room.id} room={room}/>)
+            }
+            
         </section>
     </>
 }

@@ -31,7 +31,7 @@
         justify-content: center;
         align-items: center;
         gap: 0;
-        padding: 0;
+        padding: 40 0;
     }
     .footer_sec_heading{
         flex-direction: column;
@@ -39,7 +39,7 @@
         gap: 8px;
     }
     .footer_sec_links{
-        gap: 8px;
-        padding: 16px 0;
+        gap: 16px;
+        padding: 40px 0;
     }
 }

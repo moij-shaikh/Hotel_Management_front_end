@@ -1,24 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
 
-
+.landing_page{
+    background-color: var(--main_bg);
+    width: 100%;
+}
 .hero {
     background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url('../assets/hotel_bg.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 80vh;
+    min-height: 90vh;
     width: 100%;
 }
 
 .hero_content {
-    padding: 100px 50px;
-    min-height: 80vh;
-    min-width: 80vw;
+    padding: 100px 40px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: flex-start;
-    gap: 16px;
+    gap: 24px;
     margin: 0 auto;
 }
 
@@ -31,8 +30,8 @@
     font-weight: 700;
     letter-spacing: 2px;
     text-align: center;
-    backdrop-filter: blur(10px);
-    color: #E4CDA9;
+    backdrop-filter: blur(12px);
+    color: var(--accent);
 }
 
 .location_dot {
@@ -40,12 +39,12 @@
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background-color: #E4CDA9;
+    background-color: var(--accent);
 }
 
 .slogan {
-    font-family: "Cormorant";
-    font-size: 80px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(48px, 6vw, 76px);
     line-height: 88px;
     letter-spacing: -1.1px;
     font-weight: bold;
@@ -53,63 +52,75 @@
 }
 
 .slogan span {
-    color: #D5B98C;
+    color: var(--accent);
     font-style: italic;
 }
 
 .hero_content p {
     font-size: 16px;
-    color: white;
+    color: rgba(255, 255, 255,0.80);
     max-width: 480px;
     line-height: 28px;
     margin: 0;
 }
 
 .hero_button {
-    background: #D5B98C;
-    color: #25251F;
-    border: none;
+    background:var(--accent);
+    color: whitesmoke;
+    border: 1px solid var(--accent);
     border-radius: 5px;
     font-size: 14px;
     font-weight: 700;
     cursor: pointer;
     padding: 8px 32px;
     transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.hero_button span{
+    height: 14px;
 }
 
 .hero_button:hover {
     background: #E8D4B0;
+    color: var(--text);
     transform: translateY(-3px);
 }
 
 .featured_sec {
     margin-top: 64px;
     padding: 0 24px;
+     min-height: 100vh;
 }
 
 .featured_sec_info {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: 16px;
 }
 
 .featured_sec_info p {
-    max-width: 50%;
-    display: flex;
-    flex-direction: column;
-    gap: 160px;
+    width: 50%;
+    font-size: 13px;
+    line-height: 1.5;
+    font-family: "DM Sans", sans-serif;
+
 }
 
 .featured_sec_info h1 {
-    font-size: 36px;
-    line-height: 44px;
-    font-family: "DM Serif Display", serif;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    font-family:"Playfair Display", Georgia, serif;
     letter-spacing: 1px;
+    color: var(--primary);
 }
 
 .featured_sec_info span {
     background-color: #A9EDD7;
-    color: #002019;
+    color: var(--text);
     padding: 8px 16px;
     font-size: 12px;
     font-weight: 650;
@@ -122,11 +133,12 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     grid-template-rows: auto;
+    justify-content: center;
     gap: 24px;
 }
 
 .why_us_sec {
-    margin-top: 64px;
+    margin-top: 120px;
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -153,7 +165,7 @@
 
 .why_us_sec h1 {
     font-size: clamp(30px , 4vw, 42px);
-    font-family: "DM Serif Display", serif;
+    font-family: "Playfair Display", Georgia, serif;
     font-weight: 400;
     color: #1e2952;
 }
@@ -176,21 +188,33 @@
 }
 
 @media (max-width:767px) {
+    .hero{
+        padding: 40px 0;
+        min-height: 50vh;
+    }
 
     .hero_content {
-        padding: 88px 25px;
         gap: 20px;
     }
 
     .slogan {
         font-size: clamp(44px, 9vw, 62px);
-        line-height: 56px;
-        letter-spacing: -1px;
+        line-height: 1.2;
+    }
+    .slogan span{
+        font-style: normal;
+        font-size: clamp(36px, 7vw, 56px);
     }
 
     .hero_content p {
-        font-size: 14px;
+        font-size: 16px;
         max-width: 380px;
+    }
+    .featured_sec_info p{
+        width: 80%;
+    }
+    .why_us_sec{
+        margin-top: 120px;
     }
      .why_us_sec_info {
         grid-template-columns: repeat(1, minmax(0, 1fr));
@@ -201,5 +225,8 @@
 @media (max-width:400px) {
     .hero_content {
         padding: 0 16px;
+    }
+    .featured_sec_info p{
+        width: 100%;
     }
 }

@@ -1,13 +1,14 @@
 import style from "./Infocard.module.css"
 import { CheckCircle2Icon } from 'lucide-react'
-export default () => {
+export default ({icon:Icon,title,description}) => {
+
     return <article className={style.card}>
         <div className={style.icon}>
-            <CheckCircle2Icon />
+            <Icon size={24} />
         </div>
-        <h4>Direct Best-Rate Guarantee</h4>
+        <h4>{title}</h4>
         <p>
-            Book directly with zero hidden platform fees and receive complimentary late check-out when available.
+            {description}
         </p>
     </article>
 }

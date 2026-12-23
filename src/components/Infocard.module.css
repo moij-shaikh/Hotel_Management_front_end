@@ -1,16 +1,19 @@
-
-.card{
-    border: 1px solid lightgray;
-    padding: 20px;
+.card {
+    min-height: 250px;
     width: 350px;
-    background-color: white;
+
+    background: white;
+    padding: 30px;
+
+    border: 1px solid lightgray;
     border-radius: 16px;
+
     display: flex;
     flex-direction: column;
     gap: 8px;
 }
 
-.icon{
+.icon {
     background-color: #DCE1FF;
     padding: 12px;
     width: fit-content;

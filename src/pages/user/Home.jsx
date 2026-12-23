@@ -1,5 +1,7 @@
+import style from './Home.module.css'
+
 export default ()=>{
     return <>
-    <h1>Home</h1>
+    <section className={style.hero}></section>
     </>
 }

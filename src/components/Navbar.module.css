@@ -16,7 +16,7 @@
     color: var(--primary);
     font-weight: 700;
     font-size: 28px;
-    font-family: "Cormorant";
+    font-family: "Playfair Display", Georgia, serif;
 }
 
 .menu {
@@ -34,7 +34,16 @@
 
 .nav a {
     text-decoration: none;
-    color: var(--link);
+    color: var(--sec_text);
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.nav a:hover {
+    color: var(--text);
+    font-size: 16px;
+
 }
 
 .nav_btns {
@@ -50,6 +59,12 @@
     font-weight: bolder;
     background-color: transparent;
     border: none;
+    transition: all 0.3s ease;
+}
+
+.sec_btn:hover {
+    transform: scale(1.3);
+    color: var(--primary);
 }
 
 .prim_btn {
@@ -59,6 +74,13 @@
     color: white;
     background: var(--primary);
     border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.prim_btn:hover {
+    background-color: white;
+    color: var(--primary);
+    transform: scale(1.2);
 }
 
 .hamburger {
@@ -71,18 +93,22 @@
     .hamburger {
         display: inline-block;
     }
+
     .menu {
+        position: relative;
+        z-index: 4;
         display: none;
         flex-direction: column;
         align-items: start;
         position: absolute;
-        background-color: white;
+        background-color: var(--main_bg);
         top: 82px;
         left: 0;
         padding: 16px 40px;
         width: 100%;
         gap: 8px;
     }
+
     .active {
         display: flex;
     }
@@ -91,15 +117,24 @@
         flex-direction: column;
     }
 
+    .nav a {
+        font-size: 16px;
+        color: var(--text);
+        font-weight: bold;
+    }
+
     .nav_btns {
         flex-direction: column;
         align-items: start;
         gap: 4px;
     }
-    .sec_btn{
+
+    .sec_btn {
         padding: 8px;
     }
-    .prim_btn{
-        padding: 8px;
+
+    .prim_btn {
+        width: 100%;
+        padding:8px;
     }
 }
