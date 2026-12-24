@@ -22,7 +22,7 @@ export default () => {
         const res = await req.json()
         if(req.ok){
             login(res.access_token)
-            navigate("/dashboard")
+            navigate("/Home")
         }else{
             alert(res.detail)
         }

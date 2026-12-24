@@ -2,8 +2,17 @@ import style from './Sidebar.module.css'
 import { X , MenuIcon } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router'
+import authStore from "../store/authStore"
+import { useNavigate } from 'react-router'
+
 export default () => {
+    const logout=authStore((state)=>state.logout)
+    const navigate=useNavigate()
     const [isMenu, setIsMenu]=useState(false)
+    function Make_Logout(){
+        logout()
+        navigate("/")
+    }
     return <>
         <header className={style.navbar}>
             <article className={style.navbar_heading} >
@@ -27,7 +36,7 @@ export default () => {
             <nav className={`${style.navbar_links} ${isMenu ? style.show : ""}`}>
                 <Link to='/Home'>Home</Link>
                 <Link to='/booking'>Bookings</Link>
-                <button className={style.logout}>Logout</button>
+                <button className={style.logout} onClick={Make_Logout}>Logout</button>
             </nav>
         </header>
     </>
