@@ -25,7 +25,7 @@ export default () => {
                 {isMenu ? <X/>: <MenuIcon/>}
             </div>
             <nav className={`${style.navbar_links} ${isMenu ? style.show : ""}`}>
-                <Link to='/profile'>My Profile</Link>
+                <Link to='/Home'>Home</Link>
                 <Link to='/booking'>Bookings</Link>
                 <button className={style.logout}>Logout</button>
             </nav>

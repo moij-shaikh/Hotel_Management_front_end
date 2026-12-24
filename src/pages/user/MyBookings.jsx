@@ -1,13 +1,13 @@
 import style from './MyBookings.module.css'
 
-import RoomCard from '../../components/BookingRoomCard'
+import BookingRoomCard from '../../components/BookingRoomCard'
 
 export default () => {
     return <>
         <main className={style.booking_page}>
-           <RoomCard/>
-           <RoomCard/>
-           <RoomCard/>
+           <BookingRoomCard/>
+           <BookingRoomCard/>
+           <BookingRoomCard/>
         </main>
     </>
 }

@@ -4,6 +4,7 @@
     align-items: center;
     justify-content: space-between;
     position: relative;
+    background: var(--main_bg);
 }
 
 .navbar_company_info {

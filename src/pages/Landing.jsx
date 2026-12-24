@@ -3,7 +3,7 @@ import RoomCard from '../components/RoomCard'
 import Infocard from '../components/Infocard'
 import { useEffect } from 'react'
 
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, BadgeCheck, Headset, BedDouble, MapPin } from 'lucide-react'
 
 import state from '../store/roomStore'
 
@@ -18,22 +18,23 @@ export default () => {
         <main className={style.landing_page}>
 
             <section className={style.hero}>
-                <div className={style.hero_content}  id="hero">
+                <div className={style.hero_content} id="hero">
 
                     <h6 className={style.hero_address}><span className={style.location_dot}> </span>  Goa, India</h6>
                     <h1 className={style.slogan}>Where every stay <br /> <span>Feels like a vacation</span></h1>
 
                     <p>
-                       Discover thoughtfully designed rooms, exceptional
+                        Discover thoughtfully designed rooms, exceptional
                         hospitality, and peaceful moments in the heart of Goa.
                     </p>
                     <button className={style.hero_button}>
-                        Explore Rooms <span>{<ArrowRight size={16}/>}</span>
+                        Explore Rooms <span>{<ArrowRight size={16} />}</span>
                     </button>
                 </div>
             </section>
 
-            <section className={style.featured_sec} id="featured-rooms">
+           {
+            rooms.length > 0 ? ( <section className={style.featured_sec} id="featured-rooms">
                 <article className={style.featured_sec_info}>
                     <span>Quality Accommodations</span>
                     <h1>Featured Rooms & Suites</h1>
@@ -45,9 +46,10 @@ export default () => {
 
                     }
                 </div>
-            </section>
+            </section>) :""
+           }
 
-            <section className={style.why_us_sec}  id="why-us">
+            <section className={style.why_us_sec} id="why-us">
                 <div className={style.why_us_heading}>
                     <span>The Quality Standard</span>
                     <h1>Why Guests Choose US</h1>
@@ -58,10 +60,10 @@ export default () => {
                 </div>
 
                 <div className={style.why_us_sec_info}>
-                    <Infocard />
-                    <Infocard />
-                    <Infocard />
-                    <Infocard />
+                    <Infocard icon={BadgeCheck} title='Best Rate Guarantee' description='Book directly with us and enjoy best available rates without hidden platform fees. ' />
+                    <Infocard icon={Headset} title="Personalized Service" description="Our friendly team is always ready to help make your stay comfortable and memorable." />
+                    <Infocard icon={BedDouble} title="Premium Comfort" description="Relax in thoughtfully designed rooms with modern amenities and a peaceful atmosphere." />
+                    <Infocard icon={MapPin} title="Prime Location" description="Enjoy convenient access to popular attractions, local experiences, and beautiful surroundings." />
 
                 </div>
             </section>

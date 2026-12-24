@@ -5,12 +5,17 @@
     background: white;
     padding: 30px;
 
-    border: 1px solid lightgray;
+    border: 1px solid #E5E0D8;
     border-radius: 16px;
 
     display: flex;
     flex-direction: column;
     gap: 8px;
+    transition: all 0.2s ease;
+}
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35 black;
 }
 
 .icon {
@@ -18,4 +23,14 @@
     padding: 12px;
     width: fit-content;
     border-radius: 8px;
+}
+.card h4{
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--text);
+}
+.card p{
+    font-size: 14px;
+    line-height: 1.5;
+    color:#777C76 ;
 }
