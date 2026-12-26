@@ -29,9 +29,9 @@ export default () => {
             <div className={`${style.navbar_cta} ${menu ? style.show:""}`}>
                 <nav className={style.nav_links}>
                     <Link to="/admin/user">Users</Link>
-                    <Link to="/admin/room" >Room</Link>
-                    <Link to="/admin/booking" >Booking</Link>
-                    <Link to="/admin/payment" >Payment</Link>
+                    <Link to="/admin/room">Room</Link>
+                    <Link to="/admin/booking">Booking</Link>
+                    <Link to="/admin/payment">Payment</Link>
                 </nav>
                 <button>Logout</button>
             </div>

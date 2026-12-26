@@ -1,59 +1,69 @@
 import style from "./Rooms.module.css";
-import { Search } from "lucide-react";
+import { Search,Pencil,Trash } from "lucide-react";
 
 export default () => {
   return (
-    <>
-      <main className={style.room_page}>
-        <section className={style.search_sec}>
-          <form className={style.search_form}>
-            <div className={style.search_box}>
-              <Search size={17} />
-              <input
-                type="text"
-                name="room_id"
-                placeholder="Enter Id to search room."
-              />
-            </div>
-            <select>
-              <option selected value="all">
-                All Status
-              </option>
-              <option value="single">Single</option>
-              <option value="double">Double</option>
-              <option value="suite">Suite</option>
-            </select>
-          </form>
-          <button>Add Room</button>
-        </section>
+    <main className={style.room_page}>
+      <section className={style.page_heading}>
+        <span>HOTEL MANAGEMENT</span>
+        <h1>Rooms</h1>
+        <p>Manage room types, pricing and availability.</p>
+      </section>
 
-        <section className={style.room_sec}>
-          <div className={style.sec_heading}>
-            <h2>Room Iventory</h2>
+      <section className={style.page_cta}>
+        <form className={style.search_form}>
+          <div className={style.search_box}>
+            <Search size={18} />
+            <input
+              type="text"
+              name="room_id"
+              placeholder="Search by room ID..."
+            />
           </div>
-          <table className={style.room_table}>
-            <tr>
-              <th>Room ID</th>
-              <th>Type</th>
-              <th>Price/Night</th>
-              <th>Status</th>
-              <th>Action</th>
-            </tr>
+          <select>
+            <option value="all">All</option>
+            <option value="single">Single</option>
+            <option value="double">Double</option>
+            <option value="suite">Suite</option>
+          </select>
+        </form>
+        <button className={style.add_room_btn}>+ Add Room</button>
+      </section>
 
-            <tr>
-              <td className={style.row_id}>1</td>
-              <td className={style.row_type}>Single</td>
-              <td className={style.row_price}>120</td>
-              <td className={style.row_status}>Available</td>
-              <td className={style.row_cta}>
-                <button className={style.row_btn_edit}>Edit</button>
-                <button className={style.row_btn_delete}>Delete</button>
-              </td>
-            </tr>
+      <section className={style.room_sec}>
+        <div className={style.sec_heading}>
+          <h2>Room Inventory</h2>
+          <p>Overview of all hotel rooms</p>
+        </div>
+        <div className={style.room_tables}>
+          <table>
+            <thead>
+              <tr>
+                <th>Room ID</th>
+                <th>Room Type</th>
+                <th>Price / Night</th>
+                <th>Status</th>
+                <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className={style.row_id}>01</td>
+                <td className={style.row_type }>Single</td>
+                <td className={style.row_price }>120</td>
+                <td className={style.row_status }><span>Available</span></td>
+                <td className={style.row_cta}>
+                  <button className={style.row_btn_edit}><Pencil size={16}/> Edit</button>
+                  <button className={style.row_btn_delete}>< Trash size={16}/>Save</button>
 
+                </td>
+              </tr>
+            </tbody>
           </table>
-        </section>
-      </main>
-    </>
+
+        </div>
+      </section>
+
+    </main>
   );
 };
