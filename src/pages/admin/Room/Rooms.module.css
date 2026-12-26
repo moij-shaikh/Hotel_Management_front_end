@@ -1,0 +1,55 @@
+
+.room_page{
+    margin-top: 64px;
+}
+.search_sec{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 40px;
+    margin: 0 80px;
+    gap: 24px;
+    border-radius: 16px;
+    background: whitesmoke;
+    border: 1px solid black;
+}
+.search_sec button{
+    padding: 8px 16px;
+    border-radius: 16px;
+}
+.search_form{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex: 2;
+}
+.search_box{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    background-color: white;
+    padding: 8px 16px 8px 6px;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 400px;
+}
+.search_boxinput{
+    font-size: 16px;
+    border: none;
+    outline: none;
+    padding: 4px;
+}
+.search_form select{
+    max-width: 350px;
+    font-size: 16px;
+    border-radius: 8px;
+    padding:0 20px;
+    height: 46px;
+}
+
+
+.room_table{
+    border: 1px solid black;
+}

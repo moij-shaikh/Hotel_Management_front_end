@@ -32,8 +32,10 @@
 
 .room_section {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    column-gap: 24px;
+    row-gap: 32px;
+    padding: 0 40px;
 }
 
 .search_sec {

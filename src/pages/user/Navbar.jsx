@@ -1,8 +1,8 @@
-import style from './Sidebar.module.css'
+import style from './Navbar.module.css'
 import { X , MenuIcon } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router'
-import authStore from "../store/authStore"
+import authStore from "../../store/authStore"
 import { useNavigate } from 'react-router'
 
 export default () => {
@@ -34,8 +34,9 @@ export default () => {
                 {isMenu ? <X/>: <MenuIcon/>}
             </div>
             <nav className={`${style.navbar_links} ${isMenu ? style.show : ""}`}>
-                <Link to='/Home'>Home</Link>
-                <Link to='/booking'>Bookings</Link>
+                <Link to='/user/Home'>Home</Link>
+                <Link to="/user/room">Room</Link>
+                <Link to='/user/booking'>Bookings</Link>
                 <button className={style.logout} onClick={Make_Logout}>Logout</button>
             </nav>
         </header>

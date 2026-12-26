@@ -1,0 +1,96 @@
+.navbar {
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    background-color: #1e2952;
+}
+
+.company_info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: white;
+}
+
+.navbar_cta {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.nav_links{
+    display: flex;
+    align-items: center;
+   gap: 16px;
+}
+.nav_links a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-family:  'DM Sans';
+    font-size: 14px;
+    transition: all 0.2s ease;
+
+}
+.nav_links a:hover{
+    color: white;
+    font-weight: bold;
+
+}
+.navbar_cta button{
+    padding: 8px 16px;
+    background: var(--accent);
+    color: black;
+    border: 1px solid black;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family:  'DM Sans';
+    transition: all 0.2s ease;
+
+
+}
+.navbar_cta button:hover{
+    background: navajowhite;
+    transform: translate(-4px);
+}
+.mobile_controls{
+    display: none;
+}
+
+@media (max-width:767px){
+    .mobile_controls{
+        display: inline-block;
+    }
+    .navbar_cta{
+        display: none;
+        position: absolute;
+        flex-direction: column;
+        background-color: var(--main_bg);
+        top: 50px;
+        width: 100%;
+        left: 0;
+        align-items: flex-start;
+        z-index: 4;
+        padding: 24px;
+        gap: 24px;
+    }
+    .show{
+        display: flex;
+    }
+
+    .navbar_cta button{
+        width: 100%;
+    }
+    .nav_links{
+        flex-direction: column;
+    }
+    .nav_links a{
+        display: inline-block;
+        transition: all 0.2s ease;
+    }
+    .nav_links a:hover{
+        font-weight: bold;
+        color: var(--text);
+    }
+}

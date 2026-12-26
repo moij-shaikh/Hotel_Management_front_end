@@ -46,6 +46,7 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
     align-items: stretch;
+    margin-top: 64px;
 }
 
 .contact_content {

@@ -18,7 +18,6 @@ export default () => {
             })
             const data = await req.json()
             if (req.ok) {
-                alert(data)
                 setEmail(data.email)
                 setFullName(data.name)
                 setPhone(data.phone_number)
