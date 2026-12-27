@@ -1,7 +1,8 @@
 import style from "./Rooms.module.css";
 import { Search,Pencil,Trash } from "lucide-react";
-
+import { useNavigate } from "react-router";
 export default () => {
+  const navigate=useNavigate()
   return (
     <main className={style.room_page}>
       <section className={style.page_heading}>
@@ -27,7 +28,7 @@ export default () => {
             <option value="suite">Suite</option>
           </select>
         </form>
-        <button className={style.add_room_btn}>+ Add Room</button>
+        <button className={style.add_room_btn} onClick={()=>navigate("/admin/add/room")}>+ Add Room</button>
       </section>
 
       <section className={style.room_sec}>

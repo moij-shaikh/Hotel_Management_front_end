@@ -1,0 +1,26 @@
+.booking_page{
+    margin-top: 64px;
+}
+.page_heading{
+    margin: 0 24px;
+    text-align: left;
+
+}
+.page_heading span{
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    font-weight: bold;
+}
+.page_heading h1{
+    font-size: 64px;
+    font-weight: bolder;
+    color: #243b32;
+    font-family: "Playfair Display", serif;
+
+}
+.page_heading p{
+    font-size: 14px;
+    color: #858982;
+    line-height: 20px;
+}

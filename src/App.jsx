@@ -13,6 +13,8 @@ import AdminUser from "./pages/admin/users/Users"
 import AdminRoom from './pages/admin/Room/Rooms'
 import AdminLogin from './pages/admin/Login'
 import Dashboard from "./pages/admin/Dashboard"
+import AdminAddRoom from "./pages/admin/Room/AddRoom"
+
 
 import PageLayout from './Layout/PageLayout'
 import UserLayout from './Layout/UserLayout'
@@ -51,6 +53,7 @@ export default () => {
           <Route path='/admin/user' element={<AdminUser />} />
           <Route path='/admin/payment' element={<AdminPayment />} />
           <Route path='/admin/booking' element={<AdminBooking/> } />
+          <Route path='/admin/add/room' element={<AdminAddRoom/>}/>
 
         </Route>
       </Routes>
