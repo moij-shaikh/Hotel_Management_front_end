@@ -115,16 +115,16 @@
     margin-top: 22px;
 }
 
-table{
+.room_tables table{
     width: 100%;
     border-collapse: collapse;
 
 }
-thead{
+.room_tables thead{
     background:#F8F7F4 ;
 }
 
-th{
+.room_tables th{
     padding: 16px 24px;
     text-align: left;
     font-size: 11px;
@@ -134,17 +134,17 @@ th{
     border-bottom: 1px solid #E5E2DB;
     white-space: nowrap;
 }
-td{
+.room_tables td{
     padding: 16px 24px;
     font-size: 13px;
     color:#454B46 ;
     border: 1px solid #EAE8E2;
 }
-tbody tr{
+.room_tables tbody tr{
     transition: all 0.2s ease;
 }
 
-tbody tr:hover{
+.room_tables tbody tr:hover{
     background: #FAF9F6;
 }
 
@@ -234,7 +234,7 @@ tbody tr:hover{
     .room_sec{
         padding: 24px 16px;
     }
-    th,td{
+    .room_tables th,td{
         padding: 16px;
         font-size: 12px;
     }

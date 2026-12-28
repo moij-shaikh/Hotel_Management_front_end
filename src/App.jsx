@@ -14,6 +14,8 @@ import AdminRoom from './pages/admin/Room/Rooms'
 import AdminLogin from './pages/admin/Login'
 import Dashboard from "./pages/admin/Dashboard"
 import AdminAddRoom from "./pages/admin/Room/AddRoom"
+import AdminEditRoom from "./pages/admin/Room/EditRoom"
+import AdminBookingDetails from "./pages/admin/booking/BookingDetails"
 
 
 import PageLayout from './Layout/PageLayout'
@@ -54,6 +56,8 @@ export default () => {
           <Route path='/admin/payment' element={<AdminPayment />} />
           <Route path='/admin/booking' element={<AdminBooking/> } />
           <Route path='/admin/add/room' element={<AdminAddRoom/>}/>
+          <Route path='/admin/edit/room' element={<AdminEditRoom/>}/>
+          <Route path='/admin/booking/details' element={<AdminBookingDetails/>}/>
 
         </Route>
       </Routes>

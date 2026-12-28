@@ -54,9 +54,8 @@ export default () => {
                 <td className={style.row_price }>120</td>
                 <td className={style.row_status }><span>Available</span></td>
                 <td className={style.row_cta}>
-                  <button className={style.row_btn_edit}><Pencil size={16}/> Edit</button>
+                  <button className={style.row_btn_edit} onClick={()=>navigate("/admin/edit/room")}><Pencil size={16}/> Edit</button>
                   <button className={style.row_btn_delete}>< Trash size={16}/>Save</button>
-
                 </td>
               </tr>
             </tbody>

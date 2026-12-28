@@ -1,26 +1,249 @@
-.booking_page{
+.booking_page {
     margin-top: 64px;
+    box-sizing: border-box;
 }
-.page_heading{
+
+.page_heading {
     margin: 0 24px;
     text-align: left;
-
 }
-.page_heading span{
+
+.page_heading span {
     font-size: 12px;
     letter-spacing: 2px;
     color: var(--accent);
     font-weight: bold;
 }
-.page_heading h1{
+
+.page_heading h1 {
     font-size: 64px;
     font-weight: bolder;
     color: #243b32;
     font-family: "Playfair Display", serif;
-
 }
-.page_heading p{
+
+.page_heading p {
     font-size: 14px;
     color: #858982;
     line-height: 20px;
+}
+
+.search_sec {
+    padding: 24px 40px;
+    margin: 40px auto 0;
+    width: 70%;
+    background: #ffffff;
+    border: 2px solid #e5e0d5;
+    border-radius: 16px;
+}
+
+.search_sec form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.search_box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid black;
+    padding: 16px;
+    border-radius: 8px;
+    height: 40px;
+
+}
+
+.search_box input {
+    border: none;
+    outline: none;
+    font-size: 13px;
+
+
+}
+
+.search_sec select {
+    height: 40px;
+    max-width: 400px;
+    min-width: 280px;
+
+}
+
+.booking_record_sec {
+    overflow-x: auto;
+    margin: 24px auto 0;
+    background: #ffffff;
+    padding: 24px 40px;
+
+}
+
+.booking_record_sec table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.booking_record_sec thead {
+    background: #F8F7F4;
+}
+
+.booking_record_sec th {
+    text-align: left;
+    padding: 16px 24px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.booking_record_sec td {
+    border: 1px solid #e5e0d5;
+    padding: 16px 24px;
+    font-size: 16px;
+    color: #454B46;
+}
+
+.save_btn_field {
+    padding: 0;
+    text-align: center;
+}
+
+.view_booking_btn {
+    padding: 8px 32px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid black;
+    transition: all 0.2s ease;
+}
+
+.view_booking_btn:hover {
+    color: white;
+    background: black;
+}
+
+.booking_detail_page {
+    margin-top: 40px;
+}
+
+.back_btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #dce2db;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.booking_summary{
+    background-color: whitesmoke;
+}
+
+.booking_header {
+    padding: 24px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    background: #ffffff;
+    border-radius: 20px;
+    max-width: 800px;
+    width: 80%;
+    margin: 24px auto ;
+}
+
+.booking_header span {
+    font-size: 13px;
+}
+
+.booking_header h2 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    line-height: 40px;
+}
+
+.booking_header p {
+    font-size: 14px;
+    color: #565c57;
+    letter-spacing: 1.5px;
+}
+
+.status {
+    background-color: #d9efdf;
+    color: #24653b;
+    padding: 8px 16px;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.content_grid{
+    margin:0 auto;
+    max-width: 800px;
+    width: 80%;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 24px;
+    padding: 16px;
+    border: 1px solid lightgray;
+    border-radius: 16px;
+}
+.info_card, .payment_card{
+    border: 1px solid lightgray;
+    border-radius: 16px;
+    padding: 16px;
+}
+.detail_row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 24px;
+    border-bottom: 1px solid black;
+}
+.detail_row:last-child{
+    border: none;
+}
+.detail_row P,.payment_card p{
+    font-size: 14px;
+    color: #626a66;
+}
+.detail_row h4{
+    font-size: 16px;
+    color: #263c30;
+
+}
+.payment_item{}
+.payment_item h2{
+    font-size: 24px;
+    color: #263c30;
+}
+.balance{
+    background: #f0f6f1;
+    padding: 16px;
+    border-radius: 8px;
+}
+.balance h2{
+    font-size: 24px;
+    color: #244b38;
+}
+@media (max-width:1000px) {
+    .search_sec {
+        padding: 24px;
+    }
+
+    .search_sec form {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .search_box {
+        width: 100%;
+    }
+
+    .search_box input {
+        width: 100%;
+    }
+
+    .search_sec select {
+        max-width: 100%;
+
+    }
+
 }
