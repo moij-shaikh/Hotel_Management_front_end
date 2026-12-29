@@ -1,0 +1,33 @@
+
+.payment_page{
+    margin-top: 40px;
+}
+.page_heading{
+    margin: 0 40px;
+}
+
+.page_heading span{
+    color: var(--accent);
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.page_heading h1{
+    font-size: 64px;
+    font-weight: bolder;
+    font-family: "Playfair Display", serif;
+    text-align: left;
+}
+.page_heading p{
+    color: #858982;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.search_sec{
+    margin:0 auto;
+    padding: 24px 40px;
+    border: 1px solid #f8f7f8;
+    border-radius: 16px;
+    background: white;
+}
