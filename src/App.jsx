@@ -1,10 +1,10 @@
 import style from './App.module.css'
 import { Routes, Route } from 'react-router'
 
-import Landing from './pages/Landing'
-import Room from './pages/Room'
-import About from './pages/About'
-import Contact from './pages/Contact'
+import Landing from './pages/landing_page/Landing'
+import Room from './pages/room_page/Room'
+import About from './pages/about_page/About'
+import Contact from './pages/contact_page/Contact'
 
 
 import AdminBooking from "./pages/admin/booking/Booking"

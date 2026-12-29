@@ -1,6 +1,6 @@
 import style from './MyBookings.module.css'
 
-import BookingRoomCard from '../../components/BookingRoomCard'
+import BookingRoomCard from '../../components/booking_card/BookingRoomCard'
 
 export default () => {
     return <>

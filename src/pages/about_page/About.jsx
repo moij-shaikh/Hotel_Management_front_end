@@ -1,6 +1,6 @@
 import style from './About.module.css'
-import HotelImg from '../assets/hotel_bg.jpg'
-import { Star } from 'lucide-react'
+import HotelImg from '../../assets/hotel_bg.jpg'
+
 
 export default () => {
     return <>

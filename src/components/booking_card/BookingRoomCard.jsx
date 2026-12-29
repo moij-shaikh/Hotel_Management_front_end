@@ -1,5 +1,6 @@
 import style from './BookingRoomCard.module.css'
-import RoomImg from '../assets/hotel_bg.jpg'
+import RoomImg from "../../assets/hotel_bg"
+
 export default () => {
     return <>
         <section className={style.room_card}>

@@ -1,9 +1,9 @@
 import style from './Room.module.css'
-import Roomcard from '../components/RoomCard'
+import Roomcard from '../../components/room_card/RoomCard'
 import { Search , RefreshCcw} from 'lucide-react'
 import { useEffect } from 'react'
 
-import state from '../store/roomStore'
+import state from '../../store/roomStore'
 export default () => {
     const rooms =state((s)=>s.rooms)
     const fetchRoom=state((s)=>s.fetchRoom)

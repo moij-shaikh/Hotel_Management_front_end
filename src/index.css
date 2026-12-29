@@ -5,18 +5,8 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-      font-family: "Lato", sans-serif;
 }
-:root{
-    --primary:#243B32;
-    --text:#252B27;
-    --sec_text:#777C76;
 
-    --main_bg:#F7F5F0;
-    --sec_bg:#FFFFFF;
-    --accent:#C3A16B;
-
-}
 html, body, #root {
     width: 100%;
     min-height: 100vh;

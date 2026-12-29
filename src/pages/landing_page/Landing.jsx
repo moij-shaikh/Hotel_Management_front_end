@@ -1,11 +1,11 @@
 import style from './Landing.module.css'
-import RoomCard from '../components/RoomCard'
-import Infocard from '../components/Infocard'
+import RoomCard from '../../components/room_card/RoomCard'
+import Infocard from '../../components/info_card/Infocard'
 import { useEffect } from 'react'
 
 import { ArrowRight, BadgeCheck, Headset, BedDouble, MapPin } from 'lucide-react'
 
-import state from '../store/roomStore'
+import state from '../../store/roomStore'
 
 export default () => {
     const rooms = state((s) => s.rooms)
