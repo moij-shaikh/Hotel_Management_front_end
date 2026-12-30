@@ -1,13 +1,13 @@
 import style from './Landing.module.css'
 import RoomCard from '../../components/room_card/RoomCard'
-import Infocard from '../../components/info_card/Infocard'
+import InfoCard from '../../components/info_card/InfoCard'
 import { useEffect } from 'react'
 
 import { ArrowRight, BadgeCheck, Headset, BedDouble, MapPin } from 'lucide-react'
 
 import state from '../../store/roomStore'
 
-export default () => {
+function Landing() {
     const rooms = state((s) => s.rooms)
     const fetchRoom = state((s) => s.fetchRoom)
     useEffect(() => {
@@ -60,10 +60,10 @@ export default () => {
                 </div>
 
                 <div className={style.why_us_sec_info}>
-                    <Infocard icon={BadgeCheck} title='Best Rate Guarantee' description='Book directly with us and enjoy best available rates without hidden platform fees. ' />
-                    <Infocard icon={Headset} title="Personalized Service" description="Our friendly team is always ready to help make your stay comfortable and memorable." />
-                    <Infocard icon={BedDouble} title="Premium Comfort" description="Relax in thoughtfully designed rooms with modern amenities and a peaceful atmosphere." />
-                    <Infocard icon={MapPin} title="Prime Location" description="Enjoy convenient access to popular attractions, local experiences, and beautiful surroundings." />
+                    <InfoCard icon={BadgeCheck} title='Best Rate Guarantee' description='Book directly with us and enjoy best available rates without hidden platform fees. ' />
+                    <InfoCard icon={Headset} title="Personalized Service" description="Our friendly team is always ready to help make your stay comfortable and memorable." />
+                    <InfoCard icon={BedDouble} title="Premium Comfort" description="Relax in thoughtfully designed rooms with modern amenities and a peaceful atmosphere." />
+                    <InfoCard icon={MapPin} title="Prime Location" description="Enjoy convenient access to popular attractions, local experiences, and beautiful surroundings." />
 
                 </div>
             </section>
@@ -71,3 +71,5 @@ export default () => {
 
     </>
 }
+
+export default Landing

@@ -1,5 +1,5 @@
 import style from './RoomCard.module.css'
-export default ({room})=>{
+function RoomCard ({room}){
     return <>
     <section className={style.room_card}>
         <span className={style.status}>{room.status}</span>
@@ -20,3 +20,5 @@ export default ({room})=>{
     </section>
     </>
 }
+
+export default RoomCard

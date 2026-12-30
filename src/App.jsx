@@ -41,15 +41,15 @@ export default () => {
           <Route path='/contact' element={<Contact />} />
           <Route path='/login' element={<Login />} />
           <Route path='/register' element={<Register />} />
-          <Route path='/admin/login' element={< AdminLogin />} />
         </Route>
         <Route element={<UserLayout />}>
           <Route path='/user/home' element={<Home />} />
           <Route path='/user/booking' element={<MyBookings/>} />
           <Route path='/user/room' element={<Room/>}/>
-          <Route path="user/room/book" element={<BookRoom/>}/>
+          <Route path="/user/room/book" element={<BookRoom/>}/>
         </Route>
         <Route element={<AdminLayout/>}>
+          <Route path='/admin/login' element={< AdminLogin />} />
           <Route path='/admin/dashboard' element={<Dashboard />} />
           <Route path='/admin/room' element={<AdminRoom />} />
           <Route path='/admin/user' element={<AdminUser />} />

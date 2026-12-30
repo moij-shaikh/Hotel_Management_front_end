@@ -1,9 +1,12 @@
 :root{
     --color-primary:#1E2952;
+    
     --color-text-heading:#1C2233;
     --color-text-normal:#414653;
-    --color-text-light:#777D89;
-    --color-text-very_light:#A0A5AE;
+    --color-text-lighter:#777D89;
+    --color-text-very-lighter:#A0A5AE;
+
+    --color-text-light:#F7F5F0;
 
     --color-main-bg:#F7F5F0;
     --color-container-bg:#FFFFFF;
@@ -24,4 +27,40 @@
 
     --color-accent-bg:#C3A16B;
 
+}
+
+.heading1{
+    font-size: clamp(32.44px,4vw,61.04px);
+    line-height: 1.6;
+    font-weight: bolder;
+}
+.heading2{
+    font-size: clamp(28.83px,3vw,48.83px);
+    line-height: 1.6;
+    font-weight: bolder;
+}
+.heading3{
+    font-size: clamp(25.63px,2.7vw,39.06px);
+    line-height: 1.6;
+}
+.heading4{
+    font-size: clamp(22.78px,2vw,31.25px);
+    line-height: 1.6;
+}
+.heading5{
+    font-size: clamp(20.25px,1.7vw,25px);
+    line-height: 1.6;
+}
+.heading6{
+    font-size: clamp(19px,1.4vw,20px);
+    line-height: 1.6;
+}
+
+.body{
+    font-size: 16px;
+    line-height: 1.6;
+}
+.body-small{
+    font-size: 12.8px;
+    line-height: 1.6;
 }

@@ -1,6 +1,6 @@
-import style from "./Infocard.module.css"
-import { CheckCircle2Icon } from 'lucide-react'
-export default ({icon:Icon,title,description}) => {
+import style from "./InfoCard.module.css"
+
+function InfoCard({icon:Icon,title,description}){
 
     return <article className={style.card}>
         <div className={style.icon}>
@@ -12,3 +12,5 @@ export default ({icon:Icon,title,description}) => {
         </p>
     </article>
 }
+
+export default InfoCard

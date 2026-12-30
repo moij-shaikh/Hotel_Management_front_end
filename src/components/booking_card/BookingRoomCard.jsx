@@ -1,7 +1,8 @@
 import style from './BookingRoomCard.module.css'
-import RoomImg from "../../assets/hotel_bg"
+import RoomImg from "../../assets/hotel_bg.jpg"
 
-export default () => {
+
+function BookingRoomCard(){
     return <>
         <section className={style.room_card}>
             <div className={style.card_image}>
@@ -48,3 +49,5 @@ export default () => {
         </section>
     </>
 }
+
+export default BookingRoomCard

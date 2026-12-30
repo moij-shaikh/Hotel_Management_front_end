@@ -4,7 +4,7 @@ import { Search , RefreshCcw} from 'lucide-react'
 import { useEffect } from 'react'
 
 import state from '../../store/roomStore'
-export default () => {
+function Room(){
     const rooms =state((s)=>s.rooms)
     const fetchRoom=state((s)=>s.fetchRoom)
     useEffect(()=>{
@@ -79,3 +79,5 @@ export default () => {
         </section>
     </>
 }
+
+export default Room

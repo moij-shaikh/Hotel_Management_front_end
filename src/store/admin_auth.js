@@ -23,7 +23,7 @@ const admin_auth = create((set) => ({
             isLoggedIn:true
         })
     },
-    logout:(set)=>{
+    logout:()=>{
         set({
             token:null,
             isLoggedIn:false

@@ -20,6 +20,18 @@ export default () => {
                     <img src={HotelImg} alt='Hotel Image' />
                 </div>
             </section>
+                        <section className={style.footer_sec}>
+                <article className={style.footer_info}>
+                    <h1>Plan Your Next Stay at MY HOTEL</h1>
+                    <p>
+                        Browse available suites or reach out to our concierge for group and extended stays.
+                    </p>
+                </article>
+                <aside className={style.footer_btns}>
+                    <button className={style.primary_btn}>Browse Rooms</button>
+                    <button className={style.sec_btn} >Contact Us</button>
+                </aside>
+            </section>
             <section className={style.services}>
                 <h1>Facilities & Services</h1>
                 <article className={style.services_info}>
@@ -65,18 +77,7 @@ export default () => {
                     </div>
                 </article>
             </section>
-            <section className={style.footer_sec}>
-                <article className={style.footer_info}>
-                    <h1>Plan Your Next Stay at MY HOTEL</h1>
-                    <p>
-                        Browse available suites or reach out to our concierge for group and extended stays.
-                    </p>
-                </article>
-                <aside className={style.footer_btns}>
-                    <button className={style.primary_btn}>Browse Rooms</button>
-                    <button className={style.sec_btn} >Contact Us</button>
-                </aside>
-            </section>
+
         </section>
     </>
 }
