@@ -18,12 +18,12 @@ function Landing() {
         <main className={style.landing_page}>
 
             <section className={style.hero}>
-                <div className={style.hero_content} id="hero">
+                <div className={style.hero_content}>
 
                     <h6 className={style.hero_address}><span className={style.location_dot}> </span>  Goa, India</h6>
-                    <h1 className={style.slogan}>Where every stay <br /> <span>Feels like a vacation</span></h1>
+                    <h1 className={`${style.slogan} heading1`}>Where every stay <br /> <span>Feels like a vacation</span></h1>
 
-                    <p>
+                    <p className='body'>
                         Discover thoughtfully designed rooms, exceptional
                         hospitality, and peaceful moments in the heart of Goa.
                     </p>
@@ -33,27 +33,27 @@ function Landing() {
                 </div>
             </section>
 
-           {
-            rooms.length > 0 ? ( <section className={style.featured_sec} id="featured-rooms">
-                <article className={style.featured_sec_info}>
-                    <span>Quality Accommodations</span>
-                    <h1>Featured Rooms & Suites</h1>
-                    <p>Thoughtfully appointed spaces with natural daylight, bespoke linens, and quiet courtyard views.</p>
-                </article>
-                <div className={style.featured_sec_rooms}>
-                    {
-                        rooms.map((room) => <RoomCard key={room.id} room={room} />)
+            {
+                rooms.length > 0 ? (
+                    <section className={style.featured_sec} id="featured-rooms">
+                        <article className={style.featured_sec_info}>
+                            <span className='body-small'>Quality Accommodations</span>
+                            <h1 className='heading1'>Featured Rooms & Suites</h1>
+                            <p className='body-small'>Thoughtfully appointed spaces with natural daylight, bespoke linens, and quiet courtyard views.</p>
+                        </article>
+                        <div className={style.featured_sec_rooms}>
+                            {
+                                rooms.map((room) => <RoomCard key={room.id} room={room} />)
+                            }
+                        </div>
+                    </section>) : ""
+            }
 
-                    }
-                </div>
-            </section>) :""
-           }
-
-            <section className={style.why_us_sec} id="why-us">
+            <section className={style.why_us_sec}>
                 <div className={style.why_us_heading}>
-                    <span>The Quality Standard</span>
-                    <h1>Why Guests Choose US</h1>
-                    <p>
+                    <span className='body-small'>The Quality Standard</span>
+                    <h1 className='heading1'>Why Guests Choose US</h1>
+                    <p className='body'>
                         Thoughtful details and exceptional hospitality
                         make every stay memorable.
                     </p>

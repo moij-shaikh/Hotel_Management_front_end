@@ -26,33 +26,35 @@
     --color-light-blue-border:#C7D8F5;
 
     --color-accent-bg:#C3A16B;
+    --color-accent-border:#8F713F;
+    --color-primary-border:#34416B;
 
 }
 
 .heading1{
-    font-size: clamp(32.44px,4vw,61.04px);
+    font-size: clamp(30px,4vw,61.04px);
     line-height: 1.6;
     font-weight: bolder;
 }
 .heading2{
-    font-size: clamp(28.83px,3vw,48.83px);
+    font-size: clamp(26px,3vw,48.83px);
     line-height: 1.6;
     font-weight: bolder;
 }
 .heading3{
-    font-size: clamp(25.63px,2.7vw,39.06px);
+    font-size: clamp(23.63px,2.7vw,39.06px);
     line-height: 1.6;
 }
 .heading4{
-    font-size: clamp(22.78px,2vw,31.25px);
+    font-size: clamp(21.78px,2vw,31.25px);
     line-height: 1.6;
 }
 .heading5{
-    font-size: clamp(20.25px,1.7vw,25px);
+    font-size: clamp(19.25px,1.7vw,25px);
     line-height: 1.6;
 }
 .heading6{
-    font-size: clamp(19px,1.4vw,20px);
+    font-size: clamp(18px,1.4vw,20px);
     line-height: 1.6;
 }
 

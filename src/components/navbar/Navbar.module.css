@@ -61,6 +61,7 @@
     color: var(--color-text-light);
     border-radius: 8px;
     border: 1px solid var(--color-light-blue-border);
+    cursor: pointer;
 
 
 }
@@ -77,6 +78,8 @@
     color: var(--color-primary);
     background: var(--color-accent);
     border-radius: 8px;
+    cursor: pointer;
+
     transition: all 0.2s ease;
 }
 
@@ -84,6 +87,22 @@
     background-color: var(--color-light-yellow-bg);
     color: var(--color-text-heading);
 }
+.logout_btn{
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: 1px solid var(--color-light-red-border);
+    background: var(--color-light-red-bg);
+    color: var(--color-text-heading);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.logout_btn:hover{
+    background-color: var(--color-accent);
+
+}
+
 
 .hamburger {
     display: none;

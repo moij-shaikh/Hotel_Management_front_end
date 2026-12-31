@@ -35,7 +35,7 @@ function Navbar({ urls, page_type, make_logout }) {
                 {page_type === "public" ? (<>
                     <button className={style.sec_btn} onClick={() => { navigate('/login') }}>Login</button>
                     <button className={style.prim_btn} onClick={() => { navigate('/register') }}>Register</button>
-                </>) : <button className={style.logout} onClick={make_logout}>Logout</button>}
+                </>) : <button className={style.logout_btn} onClick={make_logout}>Logout</button>}
             </div>
         </div>
     </header>
