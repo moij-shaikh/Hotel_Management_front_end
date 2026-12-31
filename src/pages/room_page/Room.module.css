@@ -1,50 +1,40 @@
 .hero {
-    margin: 64px 40px 0 ;
+    margin: 80px 40px 0;
 }
 
 .hero_heading {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 16px;
 }
 
 .hero_heading h1 {
-    font-size: clamp(42px, 8vw, 36px);
-    font-weight: bold;
-    font-family: "Cormorant";
+    font-family: "Playfair Display", Georgia, serif;
+    color: var(--color-text-heading);
 
 }
 
 .hero_heading span {
     width: fit-content;
-    padding: 4px 16px;
+    padding: 8px 18px;
     border-radius: 8px;
-    background-color: #DCE1FF;
-    font-size: 12px;
+    background-color: var(--color-light-blue-bg);
     font-weight: 600;
+    letter-spacing: 2px;
 }
 
 .hero_heading p {
     max-width: 600px;
-    color: #45464E;
+    color: var(--color-text-lighter);
     font-weight: 400;
-}
-
-.room_section {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    column-gap: 24px;
-    row-gap: 32px;
-    padding: 0 40px;
 }
 
 .search_sec {
     margin: 40px;
     padding: 40px;
-    background: white;
-    border: 1px solid #DADAE2;
+    background: var(--color-container-bg);
+    border: 2px solid var(--color-light-blue-bg);
     border-radius: 8px;
-
 }
 
 .search_area {
@@ -63,13 +53,13 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
-
 }
 
 .search_area label {
     font-size: 12px;
     font-weight: 650;
-    color: #292A35;
+    color: var(--color-text-heading);
+    cursor: pointer;
 
 }
 
@@ -77,17 +67,17 @@
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    border: 1px solid black;
+    border: 1px solid var(--color-border-strong);
     padding: 4px 12px;
     border-radius: 6px;
     width: 100%;
     height: 38px;
-    color: #555B6D;
-    background-color: #FAFAFC;
+    color: var(--color-text-heading);
+    background-color: var(--color-container-bg);
 }
 
 .search_area_search_bar input[type='search'] {
-     width: 100%;
+    width: 100%;
     border: none;
     outline: none;
     padding: 4px 8px;
@@ -98,48 +88,82 @@
 select {
     font-size: 13px;
     padding: 0 10px;
-    border: 1px solid #D7D7DF;
+    border: 1px solid var(--color-border-strong);
     border-radius: 5px;
-    color: #1B1B1E;
-    background-color: #FAFAFC;
-    color: #303143;
+    color: var(--color-text-heading);
+    background-color: transparent;
+    color: var(--color-text-heading);
     width: 100%;
     height: 38px;
     cursor: pointer;
     outline: none;
 }
 
-.search_bottom{
-    border-top: 1px solid lightgray;
-    padding-top:16px;
+.search_bottom {
+    border-top: 1px solid var(--color-border-normal);
+    padding-top: 16px;
     margin-top: 16px;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-.show_available_room, .reset_filters{
+
+.show_available_room,
+.reset_filters {
     display: flex;
     align-items: center;
-    gap: 6px;
+    justify-content: center;
+    gap: 8px;
     flex-shrink: 0;
+    cursor: pointer;
 }
 
-@media (max-width:767px){
-    .search_area{
-        grid-template-columns: repeat(2,1fr);
+.room_section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    column-gap: 24px;
+    row-gap: 32px;
+    padding: 0 40px;
+}
+
+@media (max-width:767px) {
+    .search_area {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .room_section {
+        justify-content: center;
+
     }
 }
 
-@media (max-width:565px){
-    .search_sec{
+@media (max-width:565px) {
+    .search_sec {
         padding: 16px;
+        max-width: 400px;
+        margin: 40px auto;
     }
-    .search_area{
+
+    .search_area {
         grid-template-columns: 1fr;
     }
-    .search_bottom{
+
+    .search_bottom {
         flex-direction: column;
         gap: 8px;
         align-items: flex-start;
+    }
+}
+
+@media (max-width:440px) {
+    .search_sec {
+        max-width: 300px;
+        margin: 24px auto 40px;
+
+
+    }
+
+    .room_section {
+        justify-content: center;
     }
 }

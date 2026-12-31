@@ -15,13 +15,14 @@ function Room(){
     return <>
         <section className={style.hero}>
             <div className={style.hero_heading}>
-                <span>MY HOTEL Collection</span>
-                <h1>Rooms & Suites</h1>
-                <p>
+                <span className='body-small'>MY HOTEL Collection</span>
+                <h1 className="heading1">Rooms & Suites</h1>
+                <p className='body'>
                     Filter by room category, guest capacity, nightly rate, or real-time availability to find the right space for your stay.
                 </p>
             </div>
         </section>
+        
         <section className={style.search_sec}>
             <article className={style.search_area}>
                 <div id={style.search_field}>
@@ -35,9 +36,9 @@ function Room(){
                     <label htmlFor='room_type' >Room Type</label>
                     <select id='room_type' >
                         <option>All types</option>
+                        <option>Single</option>
                         <option>Deluxe</option>
                         <option>Suite</option>
-                        <option>Penthouse</option>
                     </select>
                 </div>
                 <div id={style.search_capacity}>

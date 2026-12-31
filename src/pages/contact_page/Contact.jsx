@@ -4,10 +4,10 @@ export default () => {
     return (
         <main className={style.contact_sec}>
             <section className={style.contact_hero} >
-                <span className={style.hero_label}>
+                <span className={`${style.hero_label} 'body-small'`}>
                     GET IN TOUCH
                 </span>
-                <h1>
+                <h1 className='heading1'>
                     We'd love to <br />
                     hear from you.
                 </h1>
@@ -23,7 +23,7 @@ export default () => {
                 <div className={style.contact_content}>
 
                     <article className={style.info_card}>
-                        <h2>Contact Information</h2>
+                        <h3 className='heading3'>Contact Information</h3>
 
                         <p className={style.info_intro}>
                             Reach out to us anytime. We'd be happy to assist.
